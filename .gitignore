@@ -1,0 +1,48 @@
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE configs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NLTK data (if downloaded inside project)
+nltk_data/
+
+# Logs
+*.log
+
+# Outputs
+*.csv
+*.tsv
+*.xlsx
+*.db
+*.sqlite3
+
+# Wordcloud / plots
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Environment / dependency files
+*.env
+*.bak
